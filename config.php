@@ -1,16 +1,16 @@
 <?php
-$host     = "localhost";
-$user     = "root";
-$password = "";
-$db_name  = "kapenatin_db";
+$host     = getenv('DB_HOST') ?: "localhost";
+$port     = (int)(getenv('DB_PORT') ?: 3306);
+$user     = getenv('DB_USERNAME') ?: "root";
+$password = getenv('DB_PASSWORD') ?: "";
+$db_name  = getenv('DB_NAME') ?: "kapenatin_db";
 
-$mysqli = new mysqli($host, $user, $password, $db_name);
+$mysqli = new mysqli($host, $user, $password, $db_name, $port);
 
 if ($mysqli->connect_error) {
     die("Connection failed: " . $mysqli->connect_error);
 }
 
-// Always start session here so session_id() works on every page
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }

@@ -1,6 +1,3 @@
-CREATE DATABASE IF NOT EXISTS kapenatin_db;
-USE kapenatin_db;
-
 -- ============================================================
 -- LOOKUP TABLES (sizes, milk types, sugar levels, add-ons)
 -- ============================================================
