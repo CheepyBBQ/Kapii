@@ -201,13 +201,13 @@ $show_deleted       = isset($_GET['deleted']);
         font-family: 'Quiapo Free';
         src: url('Quiapo_Free.ttf');
         }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-image: url(imgs/bg.png); min-height: 100vh; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f5ede3; min-height: 100vh; } 
         header {
             background: linear-gradient(135deg, #3d1c0b 0%, #8b5e3c 100%);
             box-shadow: 0 4px 12px rgba(61,28,11,0.3); width: 100%;
         }
         nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 30px; }
-        .logo { font-family: 'Quiapo Free';font-size: 32px; font-weight: bold; color: white;letter-spacing: 6px; }
+        .logo { font-family: 'Georgia', 'Times New Roman', serif; font-size: 28px; font-weight: bold; color: white; letter-spacing: 5px; }
         .logo a{text-decoration: none; color:white;}
         .nav-links { display: flex; gap: 20px; align-items: center; }
         .nav-links a {
