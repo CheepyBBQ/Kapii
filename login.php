@@ -83,7 +83,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             position: relative; z-index: 10;
         }
         nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 30px; }
-        .logo { font-family: 'Quiapo Free';font-size: 32px; font-weight: bold; color: white;letter-spacing: 6px; }
+        .logo { font-family: 'Georgia', 'Times New Roman', serif; font-size: 32px; font-weight: bold; color: white; letter-spacing: 6px; }
         .logo a{text-decoration: none; color:white;}
         .nav-links { display: flex; gap: 16px; align-items: center; }
         .nav-links a {
