@@ -95,7 +95,7 @@ $all_products = $mysqli->query("SELECT p.*, c.name as cat_name FROM products p L
 <title>Staff Dashboard — Kape Natin</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background: linear-gradient(to bottom, rgba(61, 28, 11, 0.75) 0%, rgba(245, 237, 227, 0.95) 65%, #ffffff 100%);background-repeat:no-repeat; min-height:100vh}
+  body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background: linear-gradient(to bottom right, #5c2d0e 0%, #8b5e3c 35%, #e6ccb2 72%, #faf6f0 100%); min-height:100vh}
   header{background:linear-gradient(135deg,#3d1c0b 0%,#8b5e3c 100%);box-shadow:0 4px 12px rgba(61,28,11,.3);width:100%}
   nav{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;flex-wrap:wrap;gap:10px}
   .logo{font-family: 'Georgia', 'Times New Roman', serif; font-size:32px;font-weight:bold;color:white;letter-spacing: 6px;}

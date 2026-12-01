@@ -71,10 +71,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             min-height: 100vh; display: flex; flex-direction: column;
         }
-        @font-face {
-        font-family: 'Quiapo Free';
-        src: url('Quiapo_Free.ttf');
-        }
 
         /* ── NAV ── */
         header {
@@ -111,8 +107,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         }
         /* ── RIGHT: HERO PANEL ── */
         .hero-panel {
-            background: linear-gradient(to bottom, rgba(61, 28, 11, 0.75) 0%, rgba(245, 237, 227, 0.95) 65%, #ffffff 100%);
-            background-position: 50%;
+            background: linear-gradient(to bottom right, #5c2d0e 0%, #8b5e3c 35%, #e6ccb2 72%, #faf6f0 100%);
             display: flex;
             align-items: center;
             justify-content: left;
@@ -151,7 +146,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             padding: 5px 16px; border-radius: 50px; margin-bottom: 22px;
         }
         .hero-content h1 {
-            font-family: 'Quiapo Free';
+            font-family: 'Georgia', 'Times New Roman', serif;
             font-size: 94px; font-weight: 800; color: white;
             line-height: 1.1; margin-bottom: 18px; letter-spacing: -0.5px;
         }

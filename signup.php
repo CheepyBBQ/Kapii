@@ -84,7 +84,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         .form-panel h1 { color: #3d1c0b; margin-bottom: 6px; font-size: 28px; }
         /* ── RIGHT: HERO PANEL ── */
         .hero-panel {
-            background: linear-gradient(to bottom, rgba(61, 28, 11, 0.75) 0%, rgba(245, 237, 227, 0.95) 65%, #ffffff 100%);
+            background: linear-gradient(to bottom right, #5c2d0e 0%, #8b5e3c 35%, #e6ccb2 72%, #faf6f0 100%);
             padding: 80px 30px;
             background-position: 50%;
             display: flex;
@@ -123,7 +123,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             padding: 5px 16px; border-radius: 50px; margin-bottom: 22px;
         }
         .hero-content h1 {
-            font-family: 'Quiapo Free';
+            font-family: 'Georgia', 'Times New Roman', serif;
             font-size: 94px; font-weight: 800; color: white;
             line-height: 1.1; margin-bottom: 18px; letter-spacing: -0.5px;
         }

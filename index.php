@@ -30,7 +30,7 @@ require("config.php");
         .nav-links a:hover { background: rgba(255,255,255,0.2); }
 
         .hero {
-            background: radial-gradient(ellipse 70% 60% at 65% 50%, rgba(200,134,75,0.18) 0%, transparent 70%);
+            background: linear-gradient(to bottom right, #5c2d0e 0%, #8b5e3c 35%, #e6ccb2 72%, #faf6f0 100%);
             padding: 80px 30px;
             text-align: center;
             position: relative;
