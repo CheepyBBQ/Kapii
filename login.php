@@ -111,7 +111,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         }
         /* ── RIGHT: HERO PANEL ── */
         .hero-panel {
-            background-image: url(imgs/bg.png);
+            background: radial-gradient(ellipse 70% 60% at 65% 50%, rgba(200,134,75,0.18) 0%, transparent 70%);
             background-position: 50%;
             display: flex;
             align-items: center;

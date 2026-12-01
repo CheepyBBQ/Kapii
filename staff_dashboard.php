@@ -95,14 +95,10 @@ $all_products = $mysqli->query("SELECT p.*, c.name as cat_name FROM products p L
 <title>Staff Dashboard — Kape Natin</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
-  @font-face {
-        font-family: 'Quiapo Free';
-        src: url('Quiapo_Free.ttf');
-        }
   body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background-image: url(imgs/bg.png); min-height:100vh}
   header{background:linear-gradient(135deg,#3d1c0b 0%,#8b5e3c 100%);box-shadow:0 4px 12px rgba(61,28,11,.3);width:100%}
   nav{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;flex-wrap:wrap;gap:10px}
-  .logo{font-family: 'Quiapo Free';font-size:32px;font-weight:bold;color:white;letter-spacing: 6px;}
+  .logo{font-family: 'Georgia', 'Times New Roman', serif; font-size:32px;font-weight:bold;color:white;letter-spacing: 6px;}
   .logo a{text-decoration: none; color:white;}
   .nav-right{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
   .nav-right a{text-decoration:none;color:white;font-weight:500;padding:6px 14px;border-radius:5px;transition:all .3s;font-size:14px}

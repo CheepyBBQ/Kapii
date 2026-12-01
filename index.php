@@ -20,7 +20,7 @@ require("config.php");
             width: 100%;
         }
         nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 30px; }
-        .logo { font-family: 'Quiapo Free'; font-size: 32px; font-weight: bold; color: white; letter-spacing: 6px; }
+        .logo { font-family: 'Georgia', 'Times New Roman', serif; font-size: 32px; font-weight: bold; color: white; letter-spacing: 6px; }
         .logo a{text-decoration: none; color:white;}
         .nav-links { display: flex; gap: 20px; align-items: center; }
         .nav-links a {
@@ -30,8 +30,7 @@ require("config.php");
         .nav-links a:hover { background: rgba(255,255,255,0.2); }
 
         .hero {
-            background-image: url(imgs/bg.png);
-            background-repeat:inherit;
+            background: radial-gradient(ellipse 70% 60% at 65% 50%, rgba(200,134,75,0.18) 0%, transparent 70%);
             padding: 80px 30px;
             text-align: center;
             position: relative;

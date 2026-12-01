@@ -46,10 +46,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             min-height: 100vh; display: flex; flex-direction: column;
         }
-        @font-face {
-        font-family: 'Quiapo Free';
-        src: url('Quiapo_Free.ttf');
-        }
 
         /* ── NAV ── */
         header {
@@ -58,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             position: relative; z-index: 10;
         }
         nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 30px; }
-        .logo { font-family: 'Quiapo Free'; font-size: 32px; font-weight: bold; color: white; letter-spacing: 6px;}
+        .logo { font-family: 'Georgia', 'Times New Roman', serif; font-size: 32px; font-weight: bold; color: white; letter-spacing: 6px;}
         .logo a{text-decoration: none; color:white;}
         .nav-links { display: flex; gap: 16px; align-items: center; }
         .nav-links a {
@@ -88,7 +84,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         .form-panel h1 { color: #3d1c0b; margin-bottom: 6px; font-size: 28px; }
         /* ── RIGHT: HERO PANEL ── */
         .hero-panel {
-            background-image: url(imgs/bg.png);
+            background: radial-gradient(ellipse 70% 60% at 65% 50%, rgba(200,134,75,0.18) 0%, transparent 70%);
+            padding: 80px 30px;
             background-position: 50%;
             display: flex;
             align-items: center;
