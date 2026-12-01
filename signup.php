@@ -84,7 +84,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         .form-panel h1 { color: #3d1c0b; margin-bottom: 6px; font-size: 28px; }
         /* ── RIGHT: HERO PANEL ── */
         .hero-panel {
-            background: radial-gradient(ellipse 70% 60% at 65% 50%, rgba(200,134,75,0.18) 0%, transparent 70%);
+            background: linear-gradient(to bottom, rgba(61, 28, 11, 0.75) 0%, rgba(245, 237, 227, 0.95) 65%, #ffffff 100%);
             padding: 80px 30px;
             background-position: 50%;
             display: flex;

@@ -50,7 +50,7 @@ $cart_stmt->close();
     <title>My Orders - Kape Natin</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: radial-gradient(ellipse 70% 60% at 65% 50%, rgba(200,134,75,0.18) 0%, transparent 70%);; min-height: 100vh; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(to bottom, rgba(61, 28, 11, 0.75) 0%, rgba(245, 237, 227, 0.95) 65%, #ffffff 100%);background-repeat:no-repeat; min-height: 100vh; }
         header { background: linear-gradient(135deg, #3d1c0b 0%, #8b5e3c 100%); box-shadow: 0 4px 12px rgba(61,28,11,0.3); width: 100%; }
         nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 30px; }
         .logo {font-family: 'Georgia', 'Times New Roman', serif; font-size: 32px; font-weight: bold; color: white;letter-spacing: 6px; }

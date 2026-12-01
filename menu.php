@@ -197,10 +197,6 @@ $show_deleted       = isset($_GET['deleted']);
     <title>Menu - Kape Natin</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        @font-face {
-        font-family: 'Quiapo Free';
-        src: url('Quiapo_Free.ttf');
-        }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f5ede3; min-height: 100vh; } 
         header {
             background: linear-gradient(135deg, #3d1c0b 0%, #8b5e3c 100%);
